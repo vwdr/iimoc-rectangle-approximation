@@ -1,0 +1,22 @@
+# compiled binaries
+claude_cpp
+claude_submit
+claude_long
+claude_off
+claude_test
+claude_dbg
+solution_cpp
+*.o
+*.out.bin
+# python cache
+__pycache__/
+*.pyc
+pkg/__pycache__/
+# logs
+*.log
+# root-level example scratch
+/t1.* 
+/t2.*
+/t3.*
+claude_cfg
+solution_fix.cpp
